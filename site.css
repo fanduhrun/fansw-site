@@ -75,6 +75,14 @@ h3 { margin: 0; font-size: clamp(1.35rem, 4vw, 1.9rem); }
   border-radius: 1rem;
 }
 .screenshots figcaption, .screen figcaption { margin-top: .65rem; color: var(--muted); }
+.table-scroll { overflow-x: auto; }
+.table-scroll:focus-visible { outline: 3px solid #91500c; outline-offset: 3px; }
+.curriculum-table { border-collapse: collapse; min-width: 42rem; width: 100%; }
+.curriculum-table caption { text-align: left; margin-bottom: .5rem; }
+.curriculum-table :is(th, td) { border: 1px solid var(--line); padding: .65rem; text-align: left; vertical-align: top; }
+.curriculum-table thead, .curriculum-level { background: #e8f4ed; }
+.curriculum-level { margin-top: .75rem; padding: .85rem 1rem; border: 1px solid var(--line); border-radius: .75rem; }
+.curriculum-level summary { cursor: pointer; }
 .site-footer { border-top: 1px solid var(--line); font-size: .9rem; }
 
 @media (max-width: 38rem) {
