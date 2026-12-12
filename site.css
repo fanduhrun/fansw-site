@@ -44,8 +44,24 @@ h3 { margin: 0; font-size: clamp(1.35rem, 4vw, 1.9rem); }
 .detail { padding-bottom: 1rem; }
 .detail h1 { font-size: clamp(2.2rem, 7vw, 4.75rem); }
 .detail li + li { margin-top: .45rem; }
+.screenshots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 18rem));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.screenshots figure { margin: 0; }
+.screenshots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+.screenshots figcaption { margin-top: .65rem; color: var(--muted); }
 .site-footer { border-top: 1px solid var(--line); font-size: .9rem; }
 
 @media (max-width: 38rem) {
   .apps { grid-template-columns: minmax(0, 1fr); }
+  .screenshots { grid-template-columns: minmax(0, 18rem); }
 }
