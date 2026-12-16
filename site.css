@@ -84,8 +84,32 @@ h3 { margin: 0; font-size: clamp(1.35rem, 4vw, 1.9rem); }
 .curriculum-level { margin-top: .75rem; padding: .85rem 1rem; border: 1px solid var(--line); border-radius: .75rem; }
 .curriculum-level summary { cursor: pointer; }
 .site-footer { border-top: 1px solid var(--line); font-size: .9rem; }
+.site-header nav a[aria-current="page"] { color: var(--ink); font-weight: 750; text-decoration-thickness: 2px; }
+.card { position: relative; transition: border-color .15s, box-shadow .15s; }
+.card .stretched::after { content: ""; position: absolute; inset: 0; border-radius: 1rem; }
+.card:hover { border-color: var(--link); box-shadow: 0 4px 14px rgba(20, 89, 75, .12); }
+.card:has(.stretched:focus-visible) { outline: 3px solid #91500c; outline-offset: 3px; }
+.card .stretched:focus-visible { outline: none; }
+.features { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.features .card { background: #fff; }
+.features h3, .audiences h3 { font-size: 1.2rem; }
+.features p { margin: .5rem 0; }
+.steps { counter-reset: step; list-style: none; padding: 0; display: grid; gap: 1rem; }
+.steps > li { counter-increment: step; position: relative; padding-inline-start: 3rem; }
+.steps > li::before { content: counter(step); position: absolute; inset-inline-start: 0; top: 0; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--link); color: #fff; font-weight: 750; }
+.toc { margin: 0 0 1rem; padding: .85rem 1rem; border: 1px solid var(--line); border-radius: .75rem; background: #fff; }
+.toc ul { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; margin: .35rem 0 0; padding: 0; list-style: none; }
+.faq details { margin-top: .6rem; padding: .75rem 1rem; border: 1px solid var(--line); border-radius: .75rem; background: #fff; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details p:last-child { margin-bottom: 0; }
+.stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 1rem; margin-top: 1rem; }
+.stats div { padding: 1rem; border: 1px solid var(--line); border-radius: .75rem; background: #e8f4ed; }
+.stats strong { display: block; font-size: 1.6rem; line-height: 1.2; }
+.callout { padding: 1rem 1.25rem; border-inline-start: 4px solid var(--link); background: #e8f4ed; border-radius: .5rem; }
+
 
 @media (max-width: 38rem) {
   .apps, .audiences, .walkthrough { grid-template-columns: minmax(0, 1fr); }
   .screenshots { grid-template-columns: minmax(0, 18rem); }
 }
+.site-footer .tm { flex-basis: 100%; margin: .5rem 0 0; font-size: .8rem; }

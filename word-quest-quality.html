@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Where Word Quest content comes from, the automated checks it passes, and how it is reviewed against the real tests.">
+  <title>Word Quest content quality | Fan SW, LLC</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="wrap site-header">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">F</span> Fan SW, LLC</a>
+    <nav aria-label="Word Quest"><a href="./">Home</a> <a href="word-quest.html">Word Quest</a> <a href="word-quest-vocabulary.html">Vocabulary</a> <a href="word-quest-reading.html">Reading</a> <a href="word-quest-college-prep.html">College prep</a> <a href="word-quest-guides.html">Guides</a> <a href="word-quest-quality.html" aria-current="page">Content quality</a> <a href="word-quest-support.html">Support</a></nav>
+  </header>
+  <main class="wrap detail">
+    <section class="hero">
+      <p class="eyebrow">Content quality</p>
+      <h1>How we check what students learn</h1>
+      <p>Test prep is only useful if it’s right. Here’s where Word Quest’s words and passages come from, what is checked automatically before every release, and the reviews we run against the real tests.</p>
+    </section>
+    <nav class="toc" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#numbers">At a glance</a></li><li><a href="#sources">Where content comes from</a></li><li><a href="#exam">Matching the real tests</a></li><li><a href="#checks">Automated checks</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#levels">Level calibration</a></li><li><a href="#limits">Known limits</a></li><li><a href="#report">Report a problem</a></li></ul></nav>
+    <section id="numbers" class="guide">
+      <h2>At a glance</h2>
+      <div class="stats">
+        <div><strong>2,516</strong> vocabulary words in 141 lessons</div>
+        <div><strong>2,875</strong> reading questions on 522 passages</div>
+        <div><strong>3,255</strong> PSAT, SAT, and ACT section questions</div>
+        <div><strong>100%</strong> of Reading lesson passages from published public-domain works</div>
+        <div><strong>40</strong> full-length ACT Reading passages (median 726 words)</div>
+        <div><strong>10</strong> review lenses, re-run as content changes</div>
+      </div>
+    </section>
+    <section id="sources" class="guide">
+      <h2>Where content comes from</h2>
+      <ul>
+        <li><strong>Vocabulary.</strong> Words are drawn from <a href="https://wordnet.princeton.edu/">Princeton WordNet 3.0</a>, the open <a href="https://github.com/carryword/english-vocabulary">carryword</a> list (MIT license), and original Word Quest entries. Definitions, clue words, and example sentences are written for students and checked against the WordNet sense being taught.</li>
+        <li><strong>Reading passages.</strong> Every practice and test passage in the Reading lessons, and every worked example, is an excerpt from a published public-domain book, story, essay, or poem: Jack London, Louisa May Alcott, Lucretia Hale, and many more. The title, author, and year appear with each passage. Short “Setting the scene” notes, “Words to know” glosses, and marked cuts (“Some text is left out here”) help younger readers without rewriting the original.</li>
+        <li><strong>PSAT and SAT questions.</strong> The real Reading and Writing sections use short texts written for the test, so most Word Quest SAT Suite questions do too. Literary and historical texts are sourced excerpts.</li>
+        <li><strong>ACT Reading.</strong> Full-length sourced passages within the length range of the real test, each with its own question set.</li>
+      </ul>
+      <p>Passage sources and licenses are listed in the app under Settings → Reading credits and About &amp; Licenses.</p>
+    </section>
+    <section id="exam" class="guide">
+      <h2>Matching the real tests</h2>
+      <p>For each test we record what the official guide and score report actually measure, such as the ISEE’s Main Idea, Supporting Ideas, Inference, and Vocabulary reading strands, and check that Word Quest teaches and tests each one. We compared against official test guides and against real and sample score reports, not just third-party summaries.</p>
+      <ul>
+        <li><strong>Question formats:</strong> SSAT synonyms and analogies, ISEE synonyms and sentence completions (including two-blank items at Upper), single short-text SAT Suite questions, and five-question ACT English passage groups.</li>
+        <li><strong>Passage length:</strong> reading passages are filtered to each test’s published length range for that level.</li>
+        <li><strong>Enough fresh material:</strong> we count how many full-length practice sittings each question pool supports before a student would see a repeat. For example, ACT Reading supports about 13 fresh sittings and SAT Reading and Writing about 18.</li>
+      </ul>
+    </section>
+    <section id="checks" class="guide">
+      <h2>Automated checks</h2>
+      <p>These run on the whole curriculum with every change, alongside automated walkthroughs of the app. A failure blocks the change.</p>
+      <ul>
+        <li>Every vocabulary lesson has 18 words at its level plus 2 stretch words, and no word appears in two levels.</li>
+        <li>Wrong answer choices are never the word itself, a synonym, or an antonym that could also be correct.</li>
+        <li>College-test questions have no duplicate choices and a written rationale for the keyed answer.</li>
+        <li>ACT Reading quotations must appear word-for-word in their passage; ACT English revisions must actually change the text.</li>
+        <li>Reading passages fall inside the length band for their test and level. Practice and test passages are kept separate, and students are told before a passage repeats.</li>
+        <li>Each test’s journey stays within its length target: 30 lessons for SSAT and ISEE, 50–60 for PSAT, SAT, and ACT.</li>
+        <li>Our coverage summaries for parents are generated from the shipped curriculum, so they can’t drift from what’s in the app.</li>
+      </ul>
+    </section>
+    <section id="reviews" class="guide">
+      <h2>Reviews</h2>
+      <p>Beyond automated checks, we review the app through ten lenses and log each finding with its fix.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Review lenses">
+        <table class="curriculum-table">
+          <caption>Review lenses</caption>
+          <thead><tr><th scope="col">Lens</th><th scope="col">Question</th><th scope="col">What we do</th></tr></thead>
+          <tbody><tr><th scope="row">Exam fidelity</th><td>Do lessons match what each test actually asks?</td><td>Lessons and question formats are mapped to the official SSAT, ISEE, College Board, and ACT specifications and cross-checked against real and sample score reports.</td></tr><tr><th scope="row">Content accuracy</th><td>Are definitions, answer keys, and explanations right?</td><td>Definitions are checked against WordNet senses; every keyed answer needs a written rationale; ACT quotations must appear in their passage.</td></tr><tr><th scope="row">Level calibration</th><td>Is each word and passage at the right level?</td><td>Words are reviewed lesson by lesson so each journey opens with useful words; passages are filtered to each test’s length range.</td></tr><tr><th scope="row">Learning science</th><td>Does the app teach the way research says people learn?</td><td>Reviewed against retrieval practice, spaced review, feedback, and rich vocabulary instruction research (Dunlosky et al.; Beck, McKeown &amp; Kucan; Hattie &amp; Timperley).</td></tr><tr><th scope="row">Educator review</th><td>Would a teacher use these lessons?</td><td>Every Reading Learn step was rewritten to define the skill, give a method, and use a sourced worked example.</td></tr><tr><th scope="row">Learner walkthroughs</th><td>Can a real student get through it?</td><td>Scripted students at each level and test, from 4th-grade SSAT Elementary to 11th-grade SAT, run through the app as automated end-to-end tests.</td></tr><tr><th scope="row">Accessibility</th><td>Can everyone use it?</td><td>Automated WCAG 2.2 AA checks on 19 screens in light and dark mode at phone widths, plus keyboard, large-text, and reduced-motion review.</td></tr><tr><th scope="row">Child-appropriate design</th><td>Does it respect a child’s time?</td><td>Benchmarked against the UK Age Appropriate Design Code: rewards count correct answers, not minutes; no streak pressure or “you’ll lose progress” warnings.</td></tr><tr><th scope="row">Privacy</th><td>What happens to a child’s data?</td><td>Reviewed against the U.S. COPPA Rule. No account, no network requests, no analytics; study data stays on the device.</td></tr><tr><th scope="row">Technical robustness</th><td>Will progress survive?</td><td>Progress is checked for durability across restarts and app updates, and unreadable data is preserved rather than wiped.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="levels" class="guide">
+      <h2>Level calibration</h2>
+      <p>Tests don’t map neatly to grades, so levels are named by difficulty: Foundations, Core, Intermediate, and Advanced. In the most recent calibration pass we read every journey’s opening lessons as a student would and asked: is this word worth learning <em>now</em>?</p>
+      <ul>
+        <li>Words that were too easy for their level moved down, and overly simple sight words such as <em>know</em> and <em>friend</em> were removed.</li>
+        <li>Each level was backfilled with words that fit it, such as <em>vigilant</em> and <em>tedious</em> in Core and <em>adversary</em> and <em>succumb</em> in Intermediate.</li>
+        <li>Journeys were capped: 30 lessons for every SSAT and ISEE goal, 56 for PSAT, SAT, and ACT, so the required work stays realistic.</li>
+      </ul>
+    </section>
+    <section id="limits" class="guide">
+      <h2>Known limits</h2>
+      <ul>
+        <li>Levels reflect editorial review, not a measured difficulty rating from student data.</li>
+        <li>Every PSAT and SAT question passes the automated checks, but only a sample has been reviewed by hand so far.</li>
+        <li>Practice results describe performance in the app. They aren’t calibrated to official scores.</li>
+        <li>Some accessibility improvements, such as further large-text layout work, are still in progress.</li>
+      </ul>
+    </section>
+    <section id="report" class="contact">
+      <h2>Report a problem</h2>
+      <p>Found a wrong answer, a confusing definition, or a passage that seems off? Email <a href="mailto:support@fansw.dev?subject=Word%20Quest%20content%20report">support@fansw.dev</a> with the test goal, the lesson name, and the question or word. A screenshot helps. Please don’t include student names.</p>
+    </section>
+  </main>
+  <footer class="wrap site-footer"><a href="./">Fan SW, LLC</a><span><a href="word-quest-privacy.html">Privacy</a> · <a href="mailto:support@fansw.dev">Contact</a></span>  <p class="tm">SAT® is a trademark registered by the College Board. PSAT/NMSQT® is a registered trademark of the College Board and the National Merit Scholarship Corporation. PSAT™ 10 is a trademark of the College Board. ACT® is a registered trademark of ACT Education Corp. SSAT® and ISEE® are registered trademarks of E3n, formed by the 2026 merger of The Enrollment Management Association and the Educational Records Bureau. None of these organizations is affiliated with, or endorses, Word Quest.</p>
+  </footer>
+</body>
+</html>
