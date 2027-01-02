@@ -34,8 +34,9 @@ python3 -m http.server 8000
 3. **Visual & Accessibility Hygiene:**
    - Keep static HTML semantic, lightweight, responsive across phone/tablet/desktop, with accurate `alt` text and `width`/`height` on screenshots, zero external tracking/analytics scripts, and zero broken links.
    - Visually inspect updated pages at mobile and desktop widths (`read_file` on screenshots) before merging.
-4. **Family collaboration (`agy` / Copilot / Codex):** Work on feature branches, run `node scripts/check-site.mjs` before pushing, and open a PR for `main` (merging to `main` publishes live to `https://fansw.dev`).
+4. **Systematic GitHub Issues & shared guidance:** Track site updates, promise fixes, and policy sync work in GitHub Issues (`fanduhrun/fansw-site`), close only with verified `node scripts/check-site.mjs` output and commit links, and feed reusable lessons back into `fanduhrun/fansw-hub`.
+5. **Family collaboration (`agy` / Copilot / Codex):** Work on feature branches, run `node scripts/check-site.mjs` before pushing, and open a PR for `main` (merging to `main` publishes live to `https://fansw.dev`).
 
 ## Central Knowledge Base & Shared Skills
 
-Cross-project specs, portfolio status, privacy/store standards, and reusable `SKILL.md` skills live in **`fanduhrun/fansw-hub`** (sibling checkout `../fansw-hub/wiki/index.md`).
+Cross-project specs, portfolio status, privacy/store standards, and reusable `SKILL.md` skills (`github-issue-workflow`, `wiki-maintainer`, `visual-ux-and-ia-audit`, `family-app-privacy-and-accounts`) live in **`fanduhrun/fansw-hub`** (sibling checkout `../fansw-hub/wiki/index.md`).
